@@ -1,4 +1,3 @@
-
 import argparse
 import pymongo
 import datetime
@@ -51,8 +50,11 @@ args = p.parse_args()
 
 # Import Excel datasets into MongoDB
 def importFiles():
-    df1 = pd.read_excel(args.workFiles[0]).fillna("")
-    df2 = pd.read_excel(args.workFiles[1]).fillna("")
+    df1 = pd.read_excel(args.workFiles[0], dtype={"Test #": "Int64"})
+    df2 = pd.read_excel(args.workFiles[1], dtype={"Test #": "Int64"})
+
+    df1 = df1.astype(object).fillna("")
+    df2 = df2.astype(object).fillna("")
 
     data1 = df1.to_dict(orient="records")
     data2 = df2.to_dict(orient="records")

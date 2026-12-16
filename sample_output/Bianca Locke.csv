@@ -1,0 +1,4 @@
+Test #,Build #,Category,Test Case,Expected Result,Actual Result,Repeatable?,Blocker?,Test Owner
+4,2024-05-23 00:00:00,Payment,Bug Case: User unable to pay,User can make a payment,User was unable to pay,no,yes,Bianca Locke
+,,,,,,,,Bianca Locke
+1,,Game,game latency going up and game slow down,"the latency is 100% not dependent on the current state of the internet of the player, which in this case it should and reduce latency on user internet speed",latency going as high as 110 which is bad for connections in general with the other players which would also result in getting kicked out of the server,yes,no(depends),Bianca Locke
